@@ -38,7 +38,19 @@ and Machine Learning techniques.
 - Age Distribution
 - Correlation Heatmap
 - Top 10 Important Features
+## Project Graphs
 
+### Abuse Labels
+![Abuse Labels](abuse_labels.png)
+
+### Age Distribution
+![Age Distribution](age_distribution.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](correlation_heatmap.png)
+
+### Important Features
+![Important Features](important_features.png)
 ## Conclusion
 The project demonstrates data analysis,
 visualization and machine learning model development.
